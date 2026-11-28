@@ -1,0 +1,4 @@
+upstream: https://github.com/mgz0227/legado-Harmony
+commit: af4b12b21ff6c903edd91fbd94bed67454aed01e
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
